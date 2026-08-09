@@ -1,0 +1,26 @@
+@font-face {
+    font-family: 'URWGeometric';
+    src: url('../fonts/URWGeometric/URWGeometricRegular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+  
+@font-face {
+    font-family: 'recoleta';
+    src: url('../fonts/recoleta/Recoleta-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TheSeason';
+    src: url('../fonts/TheSeason/Fontspring-DEMO-theseasons-reg.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+:root {
+    --primary-color: #009cf9;
+    --secondary-color: #002a42;
+    --background-color: #edfbff;
+  }

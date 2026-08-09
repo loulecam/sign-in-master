@@ -1,0 +1,21 @@
+version: "3.8"
+services:
+  nginx:
+    restart: always
+    image: nginx:1-alpine
+    ports:
+      - 443:443
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./certs/:/etc/nginx/certs/
+    networks:
+      br:
+        ipv4_address: 172.16.0.2
+
+networks:
+  br:
+    driver: bridge
+    ipam:
+     config:
+       - subnet: 172.16.0.0/24
+         gateway: 172.16.0.1

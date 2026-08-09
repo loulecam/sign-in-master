@@ -1,0 +1,31 @@
+# Fichiers cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers temporaires générés
+*.log
+*.tmp
+*.swp
+*.bak
+*.dmp
+
+# Dossiers spécifiques au système d'exploitation
+.DS_Store
+Thumbs.db
+
+# Environnements virtuels
+venv/
+env/
+
+# Fichiers spécifiques à l'éditeur
+.idea/
+.vscode/
+*.code-workspace
+
+# Fichiers de configuration utilisateur
+*.env
+*.local
+
+# Dossiers ou fichiers spécifiques à votre projet
+app/processed_files/
